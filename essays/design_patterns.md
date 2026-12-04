@@ -11,7 +11,7 @@ labels:
   - Coding Standards
 ---
  
-<img width="600px" class="rounded float-start pe-4" src="../img/pattern.png"><br>
+<img width="600px" class="rounded float-start pe-4" src="../img/pattern.jpg"><br>
  
 *Consistency, or Repitition?*
  
