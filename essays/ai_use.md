@@ -11,7 +11,7 @@ labels:
   - Ethics
 ---
  
-<img width="600px" class="rounded float-start pe-4" src="../img/matrix.jpg"><br>
+<img width="200px" class="rounded float-start pe-4" src="../img/matrix.jpg"><br>
  
 *Make no mistakes*
 
