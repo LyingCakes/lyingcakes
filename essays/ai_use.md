@@ -11,7 +11,7 @@ labels:
   - Ethics
 ---
  
-<img width="200px" class="rounded float-start pe-4" src="../img/matrix.jpg"><br>
+<img width="300px" class="rounded float-start pe-4" src="../img/matrix.jpg"><br>
  
 *Make no mistakes*
 
@@ -42,7 +42,7 @@ Writing code
   Only for the final project
 Documenting code
   Never needed to because I should know what's in my code
-Quality assurance e.g. “What’s wrong with this code <code here>” or “Fix the ESLint errors in <code here>”
+Quality assurance e.g. “What’s wrong with this code code here” or “Fix the ESLint errors in code here”
   Only for very annoying bugs or errors nobody answered in stack overflow
 Other uses in ICS 314 not listed
   N/A
