@@ -18,34 +18,34 @@ labels:
 # 1 Introduction
   AI has come and it is here to stay. Good or bad, right or wrong, there is nothing anybody can do. But as they say, keep your friends close, enemies closer, as in it is the requirement for a good software engineer to know what AI can and cannot do. How one can use it for their advantage, whether the developer supports it or not. But there exists the finest of lines between who is the master and slave when it comes to developer and AI.
 # 2 AI Usage in Class
-Experience quizzes e.g. E18
-  Did not use it because there were solution videos
-Practice quizzes
-  Did not use it because there was little time to
-Quizzes
-  Did not use it because there was little time to
-Essays
-  What's the point of reading something if nobody made it
-Final project
-  Majorly influenced the look of our app
-Learning a concept / tutorial
-  Did not use it because there are better alternatives
-Answering a question in class or in Discord
-  Never had to answer a question
-Asking or answering a smart-question
-  Never had to ask a smart question
-Coding example e.g. “give an example of using Underscore .pluck”
-  Never needed to have an example
-Explaining code
-  Never needed to explain code that wasn't answered elsewhere
-Writing code
-  Only for the final project
-Documenting code
-  Never needed to because I should know what's in my code
-Quality assurance e.g. “What’s wrong with this code code here” or “Fix the ESLint errors in code here”
-  Only for very annoying bugs or errors nobody answered in stack overflow
-Other uses in ICS 314 not listed
-  N/A
+### Experience quizzes e.g. E18
+Did not use it because there were solution videos
+### Practice quizzes
+Did not use it because there was little time to
+### Quizzes
+Did not use it because there was little time to
+### Essays
+What's the point of reading something if nobody made it
+### Final project
+Majorly influenced the look of our app
+### Learning a concept / tutorial
+Did not use it because there are better alternatives
+### Answering a question in class or in Discord
+Never had to answer a question
+### Asking or answering a smart-question
+Never had to ask a smart question
+### Coding example e.g. “give an example of using Underscore .pluck”
+Never needed to have an example
+### Explaining code
+Never needed to explain code that wasn't answered elsewhere
+### Writing code
+Only for the final project
+### Documenting code
+Only for the final project as it came with the code
+### Quality assurance e.g. “What’s wrong with this code code here” or “Fix the ESLint errors in code here”
+Only for very annoying bugs or errors nobody answered in stack overflow
+### Other uses in ICS 314 not listed
+N/A
 # 3 AI Impact on Learning
   The problem with using AI to learn is that it will always dumb down or find shortcuts to understanding. It does not provide any meaningful foundation for students to learn on. But, because the AI is so nice and never questions a bad answer or response, people are more than willing to listen to it.
 # 4 AI Applications
