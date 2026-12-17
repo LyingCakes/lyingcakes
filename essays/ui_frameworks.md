@@ -11,7 +11,7 @@ labels:
   - Bootstrap 5
 ---
 
-<img width="300px" class="rounded float-start pe-4" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Roper_Boot.jpg/960px-Roper_Boot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail">
+<img width="300px" class="rounded pe-4" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Roper_Boot.jpg/960px-Roper_Boot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail">
 
 *Divception*
 
