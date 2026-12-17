@@ -4,14 +4,14 @@ type: essay
 title: "Design Patterns"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-03
-published: true
+published: false
 labels:
   - Design
   - Programming
   - Coding Standards
 ---
  
-<img width="200px" class="rounded float-start pe-4" src="../img/pattern.jpg"><br>
+<img width="200px" class="rounded pe-4" src="../img/pattern.jpg"><br>
  
 *Consistency, or Repetition?*
  
