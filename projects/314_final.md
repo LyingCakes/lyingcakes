@@ -26,4 +26,4 @@ Below is an example of the short playlist details that pops up on click. The Spo
 
 This project was a blast to make and helped give me and my group through experience in creating a fully fledged app ripe with features. Being able to deploy the app to host it and getting my friends to try out the app was a great way to learn how to take feedback and make the minor changes and suggestions. Our most common suggestion was to change a couple of buttons, minor things, that all help give a much more pleasant experience.
 
-Our project documentation can be found at: https://bowz-bops.github.io
+Our project documentation can be <a href="https://bowz-bops.github.io">found here</a>
