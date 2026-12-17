@@ -11,7 +11,7 @@ labels:
   - Software Engineering
 ---
  
-<img width="300px" class="rounded float-start pe-4" src="../img/patrick.jpg"><br>
+<img width="300px" class="rounded pe-4" src="../img/patrick.jpg"><br>
 
 *So, what'd we learn?*
 
