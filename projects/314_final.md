@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: /img/projects/my_playlists.png
+image: /img/projects/my_playlists.PNG
 title: "Bowz Bops"
 date: 2026
 published: true
@@ -22,7 +22,7 @@ Users have the ability of creating playlists, but also the ability to share, lik
 
 Below is an example of the short playlist details that pops up on click. The Spotify embed is provided by the playlist creator, but allows anybody to hear a quick sample of the song without needing a Spotify subscription.
 
-<img width="600px" class="rounded float-start pe-4" src="../projects/playlist_details.png"><br>
+<img width="600px" class="rounded float-start pe-4" src="../projects/playlist_details.PNG"><br>
 
 This project was a blast to make and helped give me and my group through experience in creating a fully fledged app ripe with features. Being able to deploy the app to host it and getting my friends to try out the app was a great way to learn how to take feedback and make the minor changes and suggestions. Our most common suggestion was to change a couple of buttons, minor things, that all help give a much more pleasant experience.
 
