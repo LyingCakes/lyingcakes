@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/projects/my_playlists.PNG
+image: img/projects/bowz_bops.PNG
 title: "Bowz Bops"
 date: 2026
 published: true
